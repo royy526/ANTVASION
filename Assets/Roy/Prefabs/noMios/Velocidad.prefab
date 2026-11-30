@@ -83,7 +83,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -8583994337478008131, guid: d1b3b6d6a6c6c144ebbf3b7bc08549fb, type: 3}
+  m_Sprite: {fileID: -68751727340038015, guid: bfe828700210d9d4bbf44ef1d1a522b1, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -107,7 +107,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CollectionController_v2
   Item:
-    Name: Velocida
+    Name: Velocidad
     Description: "Eres m\xE1s rapido"
     ItemImage: {fileID: 372740928218721709, guid: d1b3b6d6a6c6c144ebbf3b7bc08549fb, type: 3}
   HealthChange: 0
@@ -155,7 +155,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 0.53, y: 0.56}
+    oldSize: {x: 0.29, y: 0.28}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0

@@ -1,0 +1,761 @@
+fileFormatVersion: 2
+guid: 830f02e26fc67b94d80f91c3f91ee7e1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8657353674852351063
+    second: SpinSnailCell_0
+  - first:
+      213: 8740264212884685946
+    second: SpinSnailCell_1
+  - first:
+      213: 8360006499060139354
+    second: SpinSnailCell_2
+  - first:
+      213: -5099716986565133484
+    second: SpinSnailCell_3
+  - first:
+      213: 4546972913894117802
+    second: SpinSnailCell_4
+  - first:
+      213: -643250720967330086
+    second: SpinSnailCell_5
+  - first:
+      213: -7603515961109067341
+    second: SpinSnailCell_6
+  - first:
+      213: -166389745241402395
+    second: SpinSnailCell_7
+  - first:
+      213: -4679541923943552710
+    second: SpinSnailCell_8
+  - first:
+      213: -4366585016422965912
+    second: SpinSnailCell_9
+  - first:
+      213: 3420777024434678540
+    second: SpinSnailCell_10
+  - first:
+      213: 12046523394931309
+    second: SpinSnailCell_11
+  - first:
+      213: 5668088997473461852
+    second: SpinSnailCell_12
+  - first:
+      213: -1643146908323071048
+    second: SpinSnailCell_13
+  - first:
+      213: -6917921547516309270
+    second: SpinSnailCell_14
+  - first:
+      213: -7797478176867236220
+    second: SpinSnailCell_15
+  - first:
+      213: -8644833864117280749
+    second: SpinSnailCell_16
+  - first:
+      213: -8265428428842209728
+    second: SpinSnailCell_17
+  - first:
+      213: 7362266902660737691
+    second: SpinSnailCell_18
+  - first:
+      213: 5710582994439863069
+    second: SpinSnailCell_19
+  - first:
+      213: -8467418254051877625
+    second: SpinSnailCell_20
+  - first:
+      213: -3268445859854335402
+    second: SpinSnailCell_21
+  - first:
+      213: 983512791016326672
+    second: SpinSnailCell_22
+  - first:
+      213: 2234199864007310433
+    second: SpinSnailCell_23
+  - first:
+      213: -8442171681090203876
+    second: SpinSnailCell_24
+  - first:
+      213: 3658177795221637870
+    second: SpinSnailCell_25
+  - first:
+      213: 3494009466706910183
+    second: SpinSnailCell_26
+  - first:
+      213: -4582040935071486125
+    second: SpinSnailCell_27
+  - first:
+      213: -5464066220479633670
+    second: SpinSnailCell_28
+  - first:
+      213: -3680775204128905473
+    second: SpinSnailCell_29
+  - first:
+      213: 6895098144088266912
+    second: SpinSnailCell_30
+  - first:
+      213: 4476544402597385664
+    second: SpinSnailCell_31
+  - first:
+      213: -1341150371640624502
+    second: SpinSnailCell_32
+  - first:
+      213: 4686914177795984174
+    second: SpinSnailCell_33
+  - first:
+      213: 3376011901684790807
+    second: SpinSnailCell_34
+  - first:
+      213: 6077285139679827872
+    second: SpinSnailCell_35
+  - first:
+      213: 3283732189120502220
+    second: SpinSnailCell_36
+  - first:
+      213: -4036939319770028507
+    second: SpinSnailCell_37
+  - first:
+      213: -204909660674304115
+    second: SpinSnailCell_38
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SpinSnailCell_0
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 3652
+        width: 665
+        height: 623
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75c3f747c49152870800000000000000
+      internalID: 8657353674852351063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpinSnailCell_4
+      rect:
+        serializedVersion: 2
+        x: 2901
+        y: 3620
+        width: 656
+        height: 645
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa15bf736c71a1f30800000000000000
+      internalID: 4546972913894117802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpinSnailCell_6
+      rect:
+        serializedVersion: 2
+        x: 3630
+        y: 3605
+        width: 649
+        height: 687
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b9c41eb482ea7690800000000000000
+      internalID: -7603515961109067341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpinSnailCell_7
+      rect:
+        serializedVersion: 2
+        x: 4355
+        y: 3604
+        width: 644
+        height: 699
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e35e94886dd0bdf0800000000000000
+      internalID: -166389745241402395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpinSnailCell_8
+      rect:
+        serializedVersion: 2
+        x: 5085
+        y: 3627
+        width: 610
+        height: 675
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a39ebc7d96dee0fb0800000000000000
+      internalID: -4679541923943552710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpinSnailCell_9
+      rect:
+        serializedVersion: 2
+        x: 5796
+        y: 3631
+        width: 625
+        height: 656
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86dd09e0016c663c0800000000000000
+      internalID: -4366585016422965912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpinSnailCell_10
+      rect:
+        serializedVersion: 2
+        x: 6479
+        y: 3624
+        width: 675
+        height: 653
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0b2f35649a097f20800000000000000
+      internalID: 3420777024434678540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpinSnailCell_12
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 3644
+        width: 668
+        height: 606
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c56a4b199e819ae40800000000000000
+      internalID: 5668088997473461852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpinSnailCell_13
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 3643
+        width: 652
+        height: 618
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bb3f97b79e5239e0800000000000000
+      internalID: -1643146908323071048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpinSnailCell_14
+      rect:
+        serializedVersion: 2
+        x: 2180
+        y: 3636
+        width: 658
+        height: 616
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae01548510b9eff90800000000000000
+      internalID: -6917921547516309270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpinSnailCell_21
+      rect:
+        serializedVersion: 2
+        x: 3166
+        y: 3617
+        width: 196
+        height: 58
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65249c3bec524a2d0800000000000000
+      internalID: -3268445859854335402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpinSnailCell_22
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 2946
+        width: 701
+        height: 644
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 016c49c2ca326ad00800000000000000
+      internalID: 983512791016326672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpinSnailCell_23
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 2962
+        width: 672
+        height: 607
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16cb16360f8710f10800000000000000
+      internalID: 2234199864007310433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpinSnailCell_24
+      rect:
+        serializedVersion: 2
+        x: 1454
+        y: 2952
+        width: 661
+        height: 618
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1f81c7a59167da80800000000000000
+      internalID: -8442171681090203876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpinSnailCell_26
+      rect:
+        serializedVersion: 2
+        x: 2170
+        y: 2928
+        width: 653
+        height: 677
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ebdae019173d7030800000000000000
+      internalID: 3494009466706910183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpinSnailCell_27
+      rect:
+        serializedVersion: 2
+        x: 2880
+        y: 2901
+        width: 645
+        height: 701
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35fe3c6db025960c0800000000000000
+      internalID: -4582040935071486125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpinSnailCell_28
+      rect:
+        serializedVersion: 2
+        x: 3613
+        y: 2903
+        width: 607
+        height: 673
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af6a91be8bcbb24b0800000000000000
+      internalID: -5464066220479633670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpinSnailCell_29
+      rect:
+        serializedVersion: 2
+        x: 4322
+        y: 2914
+        width: 623
+        height: 658
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff6a4d314724becc0800000000000000
+      internalID: -3680775204128905473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpinSnailCell_30
+      rect:
+        serializedVersion: 2
+        x: 5028
+        y: 2906
+        width: 662
+        height: 655
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a816d1fa3f40bf50800000000000000
+      internalID: 6895098144088266912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpinSnailCell_31
+      rect:
+        serializedVersion: 2
+        x: 5724
+        y: 2900
+        width: 698
+        height: 648
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c5941a9a61ef1e30800000000000000
+      internalID: 4476544402597385664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpinSnailCell_32
+      rect:
+        serializedVersion: 2
+        x: 4322
+        y: 3268
+        width: 39
+        height: 140
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8a3afbb7d6436de0800000000000000
+      internalID: -1341150371640624502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 9f38688e62db2cc4596717f4d0db1a97
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SpinSnailCell_0: 8657353674852351063
+      SpinSnailCell_1: 8740264212884685946
+      SpinSnailCell_10: 3420777024434678540
+      SpinSnailCell_11: 12046523394931309
+      SpinSnailCell_12: 5668088997473461852
+      SpinSnailCell_13: -1643146908323071048
+      SpinSnailCell_14: -6917921547516309270
+      SpinSnailCell_15: -7797478176867236220
+      SpinSnailCell_16: -8644833864117280749
+      SpinSnailCell_17: -8265428428842209728
+      SpinSnailCell_18: 7362266902660737691
+      SpinSnailCell_19: 5710582994439863069
+      SpinSnailCell_2: 8360006499060139354
+      SpinSnailCell_20: -8467418254051877625
+      SpinSnailCell_21: -3268445859854335402
+      SpinSnailCell_22: 983512791016326672
+      SpinSnailCell_23: 2234199864007310433
+      SpinSnailCell_24: -8442171681090203876
+      SpinSnailCell_25: 3658177795221637870
+      SpinSnailCell_26: 3494009466706910183
+      SpinSnailCell_27: -4582040935071486125
+      SpinSnailCell_28: -5464066220479633670
+      SpinSnailCell_29: -3680775204128905473
+      SpinSnailCell_3: -5099716986565133484
+      SpinSnailCell_30: 6895098144088266912
+      SpinSnailCell_31: 4476544402597385664
+      SpinSnailCell_32: -1341150371640624502
+      SpinSnailCell_33: 4686914177795984174
+      SpinSnailCell_34: 3376011901684790807
+      SpinSnailCell_35: 6077285139679827872
+      SpinSnailCell_36: 3283732189120502220
+      SpinSnailCell_37: -4036939319770028507
+      SpinSnailCell_38: -204909660674304115
+      SpinSnailCell_4: 4546972913894117802
+      SpinSnailCell_5: -643250720967330086
+      SpinSnailCell_6: -7603515961109067341
+      SpinSnailCell_7: -166389745241402395
+      SpinSnailCell_8: -4679541923943552710
+      SpinSnailCell_9: -4366585016422965912
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
