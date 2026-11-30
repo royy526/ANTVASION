@@ -9,7 +9,8 @@ public class MusicManager : MonoBehaviour
     [SerializeField] private AudioSource audioSourceA;
     [SerializeField] private AudioSource audioSourceB;
     [SerializeField] private float fadeDuration = 1f;
-    [SerializeField] private float maxVolume = 0.5f;
+    [SerializeField] private float maxVolume = 1f;
+    [SerializeField] private float _musicVolume = 1f;
     [SerializeField] private SceneMusic[] sceneMusicList;
     private AudioSource currentSource;
     private AudioSource nextSource;
@@ -77,8 +78,8 @@ public class MusicManager : MonoBehaviour
             timer += Time.deltaTime;
             float progress = timer / fadeDuration;
 
-            currentSource.volume = Mathf.Lerp(maxVolume, 0f, progress);
-            nextSource.volume = Mathf.Lerp(0f, maxVolume, progress);
+            currentSource.volume = Mathf.Lerp(maxVolume * _musicVolume, 0f, progress);
+            nextSource.volume = Mathf.Lerp(0f, maxVolume * _musicVolume, progress);
 
             yield return null;
         }
@@ -125,5 +126,12 @@ public class MusicManager : MonoBehaviour
     {
         public string sceneName;
         public AudioClip musicClip;
+    }
+
+    public void SetMusicVolume(float volume)
+    {
+        _musicVolume = Mathf.Clamp01(volume);
+        if (currentSource != null) { currentSource.volume = maxVolume * _musicVolume;}
+        if (nextSource != null && nextSource.isPlaying) { nextSource.volume = maxVolume * _musicVolume; }
     }
 }

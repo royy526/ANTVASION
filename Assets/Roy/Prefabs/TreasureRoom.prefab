@@ -1019,11 +1019,7 @@ MonoBehaviour:
   _itemPrefabs:
   - {fileID: 5311696298787254035, guid: 967595199f1baa441873c8654ac19df4, type: 3}
   - {fileID: 3574320455903061730, guid: df5015cad8ed5c34b95d3cab8c8eb20a, type: 3}
-  - {fileID: 136780904794144938, guid: 34b3e2767adfbca4ea921cf9972338fe, type: 3}
-  - {fileID: 1325977375924109016, guid: 03f3e3ceecca51f42b002fb14978b5c1, type: 3}
-  - {fileID: 7124989585043595341, guid: 460d712395402bf4fab9cc51ee68c755, type: 3}
   - {fileID: 3513091315984066661, guid: a1e3c9c9d66976643b4afe3a3c5d06fb, type: 3}
-  - {fileID: 2802536575551224550, guid: 9f56e57317f9b5c408ec51fc22486bc7, type: 3}
   _minItems: 1
   _maxItems: 8
   _itemSpawnPoints:
