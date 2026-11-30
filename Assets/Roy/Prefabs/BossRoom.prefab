@@ -721,7 +721,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3149cb87ba5713346b2647f89f893d34, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SnailBossController
-  CoolDown: 0.5
+  CoolDown: 1.5
   Health: 25
 --- !u!95 &8957132775054916672
 Animator:

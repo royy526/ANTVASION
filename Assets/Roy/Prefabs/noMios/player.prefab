@@ -192,7 +192,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.009878814, y: -0.000068195164}
+  m_Offset: {x: -0.0009204075, y: 0.004003763}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -202,7 +202,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.3531983, y: 0.09904827}
+  m_Size: {x: 0.081188604, y: 0.28636038}
   m_EdgeRadius: 0
 --- !u!114 &3983886874842186515
 MonoBehaviour:
@@ -358,13 +358,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6481784665264578575}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: 0.7218428, w: 0.6920571}
-  m_LocalPosition: {x: 0.247, y: -0.169, z: 0}
+  m_LocalRotation: {x: -0, y: -0, z: 0.9999984, w: -0.001836219}
+  m_LocalPosition: {x: -0.307, y: 0.444, z: 0}
   m_LocalScale: {x: 0.45685267, y: 0.45685267, z: 0.45685267}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 299432502589663499}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 92.414}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 180.21}
 --- !u!212 &1266070270163176726
 SpriteRenderer:
   serializedVersion: 3
@@ -514,7 +514,7 @@ Transform:
   m_GameObject: {fileID: 8718336795186363867}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.181, y: 0.097, z: 0}
+  m_LocalPosition: {x: 0.176, y: 0.084, z: 0}
   m_LocalScale: {x: 0.57574, y: 0.57574, z: 0.57574}
   m_ConstrainProportionsScale: 0
   m_Children:

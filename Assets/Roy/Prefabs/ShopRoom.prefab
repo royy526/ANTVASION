@@ -1558,7 +1558,7 @@ MonoBehaviour:
   - {fileID: 3574320455903061730, guid: df5015cad8ed5c34b95d3cab8c8eb20a, type: 3}
   - {fileID: 3513091315984066661, guid: a1e3c9c9d66976643b4afe3a3c5d06fb, type: 3}
   _minItems: 1
-  _maxItems: 8
+  _maxItems: 3
   _itemSpawnPoints:
   - {fileID: 7775939680984841957}
   - {fileID: 6048324960977390085}
