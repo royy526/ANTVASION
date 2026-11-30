@@ -10,7 +10,7 @@ public class SnailBossController : MonoBehaviour
     private bool _isDead = false;
     private bool _isCoolDownAttack = false;
     public float CoolDown;
-    public float _health = 25f;
+    public float Health = 25f;
     void Start()
     {
         Player = GameObject.FindGameObjectWithTag("Player");
@@ -47,8 +47,8 @@ public class SnailBossController : MonoBehaviour
 
         if (Collition.gameObject.CompareTag("bullet") || Collition.gameObject.CompareTag("Melee"))
         {
-            _health -= 1;
-            if (_health == 0) { Death(); }
+            Health -= 1;
+            if (Health == 0) { Death(); }
         }
     }
     private void OnTriggerEnter2D(Collider2D Collition)

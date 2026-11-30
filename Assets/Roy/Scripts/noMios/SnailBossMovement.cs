@@ -4,16 +4,16 @@ public class SnailBossMovement : MonoBehaviour
 {
     public float Speed = 5.0f;
     private Rigidbody2D _rigidBody;
-    private Vector2 direction;
+    private Vector2 _direction;
     void Start()
     {
         _rigidBody = GetComponent<Rigidbody2D>();
-        direction = new Vector2(1, 1).normalized;
+        _direction = new Vector2(1, 1).normalized;
     }
 
     private void FixedUpdate()
     {
-       _rigidBody.linearVelocity = direction * Speed;
+       _rigidBody.linearVelocity = _direction * Speed;
     }
 
     private void OnCollisionEnter2D(Collision2D collision)
@@ -21,7 +21,7 @@ public class SnailBossMovement : MonoBehaviour
         if (collision.gameObject.CompareTag("Wall"))
         {
             Vector2 WallContact = collision.contacts[0].normal;
-            direction = Vector2.Reflect(direction, WallContact);
+            _direction = Vector2.Reflect(_direction, WallContact);
         }
     }
 }
