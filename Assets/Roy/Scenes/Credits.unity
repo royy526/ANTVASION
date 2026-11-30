@@ -301,7 +301,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CreditsScroller
   _creditsContainer: {fileID: 1956979029}
-  _scrollSpeed: 50
+  _scrollSpeed: 30
   _mainMenuScene: MainMenu
 --- !u!1 &393745041
 GameObject:
