@@ -25,5 +25,10 @@ public class MenuManager : MonoBehaviour
     {
         fader.FadeToScene("Tutorial");
     }
+
+    public void Back()
+    {
+        fader.FadeToScene("MainMenu");
+    }
 }
 

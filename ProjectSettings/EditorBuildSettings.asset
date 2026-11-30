@@ -14,5 +14,14 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Roy/Scenes/MainMenu.unity
     guid: 99414759ca60a13498a4f27401481968
+  - enabled: 1
+    path: Assets/Roy/Scenes/Tutorial.unity
+    guid: e3ee1638748e62c4db42477ff52f8ed7
+  - enabled: 1
+    path: Assets/Roy/Scenes/Settings.unity
+    guid: 4412122400c6b024999f0ebca0b64bdf
+  - enabled: 1
+    path: Assets/Roy/Scenes/Credits.unity
+    guid: b5b34a2e8d0dcd74f82da649db9d09da
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

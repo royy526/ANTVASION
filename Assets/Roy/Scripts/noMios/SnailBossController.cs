@@ -38,6 +38,10 @@ public class SnailBossController : MonoBehaviour
 
     public void Death()
     {
+        SceneFade fader = null;
+        SceneFade[] allFaders = FindObjectsByType<SceneFade>(FindObjectsInactive.Include, FindObjectsSortMode.None);
+        if (allFaders.Length > 0) { fader = allFaders[0]; }
+        if (fader != null) { fader.FadeToScene("Credits"); }
         Destroy(gameObject);
     }
 
