@@ -110,8 +110,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyController_v2
   CurrentState: 0
   EnemyType: 0
-  Range: 3
-  Speed: 0.2
+  Range: 5
+  Speed: 0.4
   AttackRange: 0.2
   CoolDown: 3
   _health: 6

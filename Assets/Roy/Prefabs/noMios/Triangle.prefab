@@ -111,7 +111,7 @@ MonoBehaviour:
   CurrentState: 0
   EnemyType: 0
   Range: 4
-  Speed: 0.5
+  Speed: 0.7
   AttackRange: 0.5
   CoolDown: 3
   _health: 4

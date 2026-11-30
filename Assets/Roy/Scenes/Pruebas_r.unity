@@ -1758,7 +1758,7 @@ MonoBehaviour:
   _baseShootCooldown: 2
   _baseMeleeCooldown: 1
   _baseBulletSize: 1
-  _baseDamage: 1
+  _baseDamage: 2
   _baseBulletSpeed: 2
   HealthText: {fileID: 1654158382}
 --- !u!61 &8925829459083600649
